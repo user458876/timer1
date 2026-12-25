@@ -2,7 +2,7 @@ name: Timer1 Workflow
 on:
   repository_dispatch:
     types: [run-workflow]
-  workflow_dispatch:
+  #workflow_dispatch:
 
 jobs:
   run:
